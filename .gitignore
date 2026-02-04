@@ -1,0 +1,6 @@
+# 忽略 Windows 系統產生、會損壞 Git 索引的檔案
+desktop.ini
+thumbs.db
+
+# 忽略 VS Code 的個人設定資料夾
+.vscode/
